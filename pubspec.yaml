@@ -1,0 +1,34 @@
+name: dynamic_forms_app
+description: "Generador de Formularios Dinámicos - Server-Driven UI"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP client para llamadas a la API de Laravel
+  http: ^1.2.2
+
+  # Image picker para captura de fotos con cámara/galería
+  image_picker: ^1.1.2
+
+  # Widget de lienzo para firmas digitales
+  signature: ^5.5.0
+
+  # Acceso a directorios de archivos temporales
+  path_provider: ^2.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

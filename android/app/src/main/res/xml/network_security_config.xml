@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Configuración de seguridad de red para Android.
+    Permite tráfico HTTP en claro SOLO hacia la IP del servidor local (10.0.0.199).
+    En producción, cambia la URL a HTTPS y elimina esta configuración.
+-->
+<network-security-config>
+    <!-- Dominio local del servidor Laravel — permite HTTP sin cifrar -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">10.0.0.199</domain>
+    </domain-config>
+    <!-- Todo el demás tráfico requiere HTTPS -->
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>
